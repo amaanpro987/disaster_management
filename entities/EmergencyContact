@@ -1,0 +1,43 @@
+{
+  "name": "EmergencyContact",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Contact name or organization"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Phone number"
+    },
+    "email": {
+      "type": "string",
+      "format": "email",
+      "description": "Email address"
+    },
+    "role": {
+      "type": "string",
+      "description": "Role or position"
+    },
+    "region": {
+      "type": "string",
+      "description": "Geographic region coverage"
+    },
+    "service_type": {
+      "type": "string",
+      "enum": [
+        "fire_department",
+        "police",
+        "medical",
+        "disaster_management",
+        "school_admin"
+      ],
+      "description": "Type of emergency service"
+    }
+  },
+  "required": [
+    "name",
+    "phone",
+    "service_type"
+  ]
+}

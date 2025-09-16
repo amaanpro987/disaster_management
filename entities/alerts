@@ -1,0 +1,57 @@
+{
+  "name": "Alert",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Alert title"
+    },
+    "message": {
+      "type": "string",
+      "description": "Alert message content"
+    },
+    "alert_type": {
+      "type": "string",
+      "enum": [
+        "warning",
+        "emergency",
+        "advisory",
+        "drill"
+      ],
+      "description": "Type of alert"
+    },
+    "region": {
+      "type": "string",
+      "description": "Target region for the alert"
+    },
+    "disaster_type": {
+      "type": "string",
+      "enum": [
+        "earthquake",
+        "flood",
+        "fire",
+        "cyclone",
+        "tsunami",
+        "landslide",
+        "drought"
+      ],
+      "description": "Type of disaster"
+    },
+    "priority": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high",
+        "critical"
+      ],
+      "description": "Alert priority level"
+    },
+    "expiry_date": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When the alert expires"
+    },
+    "active": {
+      "type": "boolean",
+ 
